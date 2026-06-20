@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portfolio-body">
+    <nav class="portfolio-nav">
+        <a href="index.html" class="logo">&larr; Main Dashboard Hub</a>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="portfolio-section">
+        <h1>Hi, I am an Associate <span>Software Engineer</span></h1>
+        <p>Welcome to my professional web portfolio. I specialize in designing and engineering high-fidelity, user-centric interfaces across digital platforms.</p>
+        <div><a href="#projects" class="portal-btn">Explore Work Samples</a></div>
+    </section>
+
+    <section id="projects" class="portfolio-section">
+        <h2>System Projects Portfolio</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-card-item">
+                <h3>Stateful To-Do App</h3>
+                <p>An application utilizing client browser storage variables to capture, construct, and preserve data rows.</p>
+            </div>
+            <div class="portfolio-card-item">
+                <h3>Dynamic Store Interface</h3>
+                <p>A sorting framework processing array transformations based on real-time dropdown states.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="portfolio-section">
+        <h2>Initiate Contact</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Full Identity Name" required>
+            <input type="email" placeholder="Network Mail Account (Email)" required>
+            <textarea placeholder="Outline objective scope or inquiry details..." rows="5" required></textarea>
+            <button type="submit">Submit Information Package</button>
+        </form>
+    </section>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>

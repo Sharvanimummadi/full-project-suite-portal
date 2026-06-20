@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Dynamic Catalog System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="products-body">
+    <a href="index.html" class="back-link">&larr; Return to Dashboard Hub</a>
+    <h1>Product Directory Catalog</h1>
+
+    <div class="product-control-panel">
+        <div class="product-control-box">
+            <label for="catDropdown">Category Parameter</label>
+            <select id="catDropdown">
+                <option value="all">Display All Inventory</option>
+                <option value="electronics">Electronics Hardware</option>
+                <option value="apparel">Apparel & Garments</option>
+            </select>
+        </div>
+        <div class="product-control-box">
+            <label for="sortDropdown">Sorting Arrangement</label>
+            <select id="sortDropdown">
+                <option value="default">Standard Order</option>
+                <option value="low-to-high">Pricing: Ascending</option>
+                <option value="high-to-low">Pricing: Descending</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="catalog-target" class="catalog-layout"></div>
+
+    <script src="products.js"></script>
+</body>
+</html>
